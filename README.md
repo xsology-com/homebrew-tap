@@ -1,9 +1,9 @@
 # homebrew-Peek
 
-Personal Homebrew tap for [Peek](https://github.com/tblair/Peek), a fast, minimalistic, keyboard-driven image viewer for macOS.
+Personal Homebrew tap for [Peek](https://github.com/tblair/Peek), a fast, minimalistic, keyboard-driven image viewer for macOS — a shared tap for all of this account's apps.
 
 ```
-brew tap tblair/Peek
+brew tap tblair/tap
 brew install --cask Peek
 ```
 
