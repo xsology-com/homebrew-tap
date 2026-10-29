@@ -61,7 +61,11 @@ end
 # on version alone, so nothing else in the cask needs touching. The
 # all-zeros sha256 below is a seed: it is never consumed for an install
 # before the workflow replaces it with the CI-built DMG's actual hash.
-cask "Peek" do
+# Homebrew reserves lowercase cask tokens (brew 7 lowercases every token
+# before short-name resolution, so a title-cased token here can never
+# load). The human-facing name and the app stay title-cased; both
+# `brew install --cask peek` and `brew install --cask Peek` resolve.
+cask "peek" do
   version "0.3.0"
   sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
