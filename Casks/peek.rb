@@ -67,7 +67,7 @@ end
 # `brew install --cask peek` and `brew install --cask Peek` resolve.
 cask "peek" do
   version "0.3.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "e634297da07048aa72b79d041011fa9b8230fe018cf3a02c8aaa0bbbf5d6ddaf"
 
   url "https://github.com/tblair/Peek/releases/download/v#{version}/Peek.dmg",
       using: GitHubReleaseAssetDownloadStrategy
