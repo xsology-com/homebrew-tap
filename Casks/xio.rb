@@ -1,4 +1,4 @@
-# SYN-35: Peek's repo is private, so its Release assets can't be fetched
+# SYN-35: Xio's repo is private, so its Release assets can't be fetched
 # anonymously — a plain `releases/download` URL gets GitHub's login page
 # and brew reports a (bogus) checksum mismatch on the HTML. This strategy
 # keeps the cask's URL a standard release link (see below) and, only at
@@ -57,24 +57,30 @@ class GitHubReleaseAssetDownloadStrategy < CurlDownloadStrategy
 end
 
 # Version and sha256 are updated on every dotted-triple release (vX.Y.Z)
-# by Peek's GitHub Actions release workflow — the `url` line is templated
+# by Xio's GitHub Actions release workflow — the `url` line is templated
 # on version alone, so nothing else in the cask needs touching. The
 # all-zeros sha256 below is a seed: it is never consumed for an install
 # before the workflow replaces it with the CI-built DMG's actual hash.
 # Homebrew reserves lowercase cask tokens (brew 7 lowercases every token
 # before short-name resolution, so a title-cased token here can never
 # load). The human-facing name and the app stay title-cased; both
-# `brew install --cask peek` and `brew install --cask Peek` resolve.
-cask "peek" do
+# `brew install --cask xio` and `brew install --cask Xio` resolve.
+#
+# Replaces the pre-rename `peek` cask (Peek → Xio, SYN-48). Any machine
+# with the old cask installed must uninstall it by hand first:
+#   brew uninstall --cask peek
+# (that cask's downloader pointed at the old tblair/Peek repo, which no
+# longer produces releases once shipping continues as tblair/Xio).
+cask "xio" do
   version "0.3.0"
   sha256 "e634297da07048aa72b79d041011fa9b8230fe018cf3a02c8aaa0bbbf5d6ddaf"
 
-  url "https://github.com/tblair/Peek/releases/download/v#{version}/Peek.dmg",
+  url "https://github.com/tblair/Xio/releases/download/v#{version}/Xio.dmg",
       using: GitHubReleaseAssetDownloadStrategy
 
-  name "Peek"
+  name "Xio"
   desc "Fast, minimalistic, keyboard-driven image viewer for macOS"
-  homepage "https://github.com/tblair/Peek"
+  homepage "https://github.com/tblair/Xio"
 
-  app "Peek.app"
+  app "Xio.app"
 end
