@@ -73,7 +73,7 @@ end
 # longer produces releases once shipping continues as tblair/Xio).
 cask "xio" do
   version "0.3.0"
-  sha256 "e634297da07048aa72b79d041011fa9b8230fe018cf3a02c8aaa0bbbf5d6ddaf"
+  sha256 "cec799e187fe786f1ed8f4eaa8c1c0e3ad368c183e57ef608785a16c45e665c7"
 
   url "https://github.com/tblair/Xio/releases/download/v#{version}/Xio.dmg",
       using: GitHubReleaseAssetDownloadStrategy
