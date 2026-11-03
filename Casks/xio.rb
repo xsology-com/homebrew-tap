@@ -72,8 +72,8 @@ end
 # (that cask's downloader pointed at the old tblair/Peek repo, which no
 # longer produces releases once shipping continues as tblair/Xio).
 cask "xio" do
-  version "0.4.0"
-  sha256 "14d605e45f938c1780c1923dac8cf13b8e69fb86a2f017fb776fc65b1f67a4a1"
+  version "0.5.0"
+  sha256 "0e42167acf2d963032079dcbf5891f69ba85b87871dd2b8ce2f573986433c6f8"
 
   url "https://github.com/tblair/Xio/releases/download/v#{version}/Xio.dmg",
       using: GitHubReleaseAssetDownloadStrategy
