@@ -1,6 +1,6 @@
 cask "xio" do
-  version "0.8.0"
-  sha256 "b869c868ef62016c452f88c43cc60d4d14c0842e9179f533502ffb6138a56c92"
+  version "1.0.0"
+  sha256 "b6748433d86a8437c8d544cfc1e9d218a635e80fe9530aefc08185c41f21b8bf"
 
   url "https://github.com/xsology-com/XioReleases/releases/download/v#{version}/Xio.dmg"
   name "Xio"
@@ -8,6 +8,7 @@ cask "xio" do
   homepage "https://xsology.com/xio"
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Xio.app"
