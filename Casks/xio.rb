@@ -1,6 +1,6 @@
 cask "xio" do
   version "1.0.0"
-  sha256 "23551b6bbf97d9e28717d638f37277913a0a4786a4ad8e7a00e0b5c892fc7861"
+  sha256 "6168c3ddeb107404449afb8b11eb1557fff9c0ab7cac59a5dcd08d4853407d9d"
 
   url "https://github.com/xsology-com/XioReleases/releases/download/v#{version}/Xio.dmg"
   name "Xio"
